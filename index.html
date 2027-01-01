@@ -126,14 +126,7 @@
       margin-bottom: 0.5rem;
     }
 
-    .prix {
-      color: var(--cuir);
-      font-weight: bold;
-      margin-top: 0.8rem;
-      font-size: 1.1rem;
-    }
-
-    .contact {
+    .reseaux {
       text-align: center;
       background-color: var(--fond-carte);
       border: 2px dashed var(--peche);
@@ -141,9 +134,16 @@
       padding: 2rem;
     }
 
+    .boutons-reseaux {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1.2rem;
+    }
+
     .bouton {
       display: inline-block;
-      margin-top: 1.2rem;
       background-color: var(--marron);
       color: #FFFBF6;
       text-decoration: none;
@@ -155,6 +155,14 @@
 
     .bouton:hover {
       background-color: var(--cuir);
+    }
+
+    .bouton-secondaire {
+      background-color: var(--cuir);
+    }
+
+    .bouton-secondaire:hover {
+      background-color: var(--marron);
     }
 
     footer {
@@ -176,7 +184,7 @@
     <nav>
       <a href="#atelier">L'atelier</a>
       <a href="#creations">Créations</a>
-      <a href="#contact">Contact</a>
+      <a href="#reseaux">Réseaux</a>
     </nav>
   </header>
 
@@ -185,37 +193,41 @@
       <h2>Bienvenue dans l'atelier</h2>
       <p>
         Chaque pièce est imaginée, découpée et cousue à la main avec soin.
-        Des créations durables en cuir, uniques et pensées pour vous accompagner au quotidien.
+        Des créations durables en cuir, uniques et pensées pour accompagner le quotidien.
       </p>
     </section>
 
     <section id="creations">
-      <h2>Nos créations</h2>
+      <h2>Les créations</h2>
       <div class="grille">
         <div class="carte">
           <h3>Porte-monnaie</h3>
           <p>Compact et pratique, avec bouton-pression doré et coutures sellier.</p>
-          <p class="prix">Sur commande</p>
         </div>
 
         <div class="carte">
           <h3>Porte-cartes</h3>
           <p>Fin et élégant, parfait pour glisser l'essentiel dans une poche.</p>
-          <p class="prix">Sur commande</p>
         </div>
 
         <div class="carte">
           <h3>Petits accessoires</h3>
-          <p>Porte-clés, marque-pages et créations personnalisables sur demande.</p>
-          <p class="prix">Sur commande</p>
+          <p>Porte-clés, marque-pages et pièces travaillées à la main.</p>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
-      <h2>Commander ou poser une question</h2>
-      <p>Une envie particulière, une couleur ou une idée de cadeau personnalisé ?</p>
-      <a href="mailto:contact@atelier-melichou.fr" class="bouton">Envoyer un message</a>
+    <section id="reseaux" class="reseaux">
+      <h2>Suivre l'atelier</h2>
+      <p>Retrouvez les dernières pièces et coulisses de fabrication sur les réseaux.</p>
+      <div class="boutons-reseaux">
+        <a href="https://www.instagram.com/latelierdemelichou" target="_blank" rel="noopener noreferrer" class="bouton">
+          Instagram
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="bouton bouton-secondaire">
+          Facebook
+        </a>
+      </div>
     </section>
   </main>
 
